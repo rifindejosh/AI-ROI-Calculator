@@ -1,0 +1,6 @@
+Task_Name,Hourly_Rate_USD,Manual_Hours_Per_Week,Manual_Weekly_Cost,AI_Tool_Name,AI_Weekly_Sub_Cost,AI_Hours_Per_Week,Total_AI_Weekly_Cost,True_Weekly_ROI,Verdict
+Example 1: Data Extraction,35,10,350,DocuParse AI,5,1,40,310,WINNER - DEPLOY
+Example 2: Blog Writing,40,5,200,GenericGPT Wrapper,10,6,250,-50,SCAM - CANCEL
+[Insert Your Task Here],0,0,0,[Insert Tool Name],0,0,0,0,TBD
+[Insert Your Task Here],0,0,0,[Insert Tool Name],0,0,0,0,TBD
+[Insert Your Task Here],0,0,0,[Insert Tool Name],0,0,0,0,TBD
